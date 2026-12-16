@@ -22,4 +22,4 @@ PocketPet **no contiene publicidad de terceros** ni utiliza redes de seguimiento
 
 ## 6. Contacto
 Si tienes preguntas sobre esta Política de Privacidad o sobre el funcionamiento de la aplicación, puedes escribirnos a:  
-**Correo de contacto:** [tu-correo@ejemplo.com]
+**Correo de contacto:** [carloscortespa@gmail.com]
